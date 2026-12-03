@@ -1,0 +1,6 @@
+{
+  "name": "Rudra Studios — AI Deal Concierge",
+  "description": "Conversational AI studio concierge for Rudra Studios in Rajahmundry to negotiate custom wedding and event photography deals directly through chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
